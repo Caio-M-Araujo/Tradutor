@@ -1,0 +1,50 @@
+<!DOCTYPE html> <!--estamos usando a versao mais recente do HTML -->
+
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Tradutor CMA</title>
+</head>
+
+<body>
+    <div class="Caixa_maior">
+        <textarea class="input-texto"></textarea>
+
+        <div class="Controle">
+
+            <select class="idioma">
+
+                <option value="en">Inglês</option>
+                <option value="es">Espanhol</option>
+                <option value="fr">Francês</option>
+                <option value="de">Alemão</option>
+                <option value="it">Italiano</option>
+                <option value="ja">Japonês</option>
+
+            </select>
+
+            <button onclick="traduzir()"> <img src="img/traduzir.svg"> </button>
+           
+            <button onclick="ouvirVoz()"> <img src="img/microfone.svg"> </button>
+
+        </div>
+
+        <div class="resultado">
+
+            <h3 class="titulo-traducao">Tradução</h3>
+
+            <p class="traducao">A Traduçao aparecerá aqui:</p>
+
+        </div>
+
+
+
+    </div>
+</body>
+
+<script src="scripts.js"></script>
+
+</html>

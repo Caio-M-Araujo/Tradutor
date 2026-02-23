@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-image: url("img/mapa.jpg");
+    /* Adiciona a imagem de fundo */
+    background-size: cover;
+    /* Garante que a imagem cubra toda a área de fundo */
+    background-position: center;
+    /* Centraliza a imagem de fundo */
+    height: 100vh;
+    /* Garante que o corpo ocupe toda a altura da janela */
+
+    display: flex;
+    /* mostrar / flexivel */
+
+    align-items: center;
+    /* Alinha os itens verticalmente ao centro */
+    justify-content: center;
+    /* Alinha os itens horizontalmente ao centro */
+}
+
+.Caixa_maior {
+    background-color: #000000;
+    /* Fundo branco com transparência */
+    width: 450px;
+    /* Largura fixa */
+    border-radius: 10px;
+    /* Bordas arredondadas */
+    padding: 20px;
+    /* Espaçamento interno */
+}
+
+.input-texto {
+    width: 100%;
+    /* Largura total do contêiner pai */
+    height: 100px;
+    /* Altura fixa */
+    border: none;
+    /* Bordas arredondadas */
+    outline: none;
+    /* Remove a borda quando eu clico nele */
+    background: #ffffff;
+    /* Fundo branco com transparência */
+    border-radius: 15px;
+    /* Bordas arredondadas */
+    color: rgb(20, 19, 19);
+    /* Cor do texto */
+    font-size: 16px;
+    /* Tamanho da fonte */
+    padding: 7px;
+    /* Espaçamento interno */
+}
+
+.idioma {
+    width: 100%;
+    /* Largura total do contêiner pai */
+    border: none;
+    /* Remove a borda */
+    outline: none;
+    /* Remove a borda quando eu clico nele */
+    border-radius: 15px;
+    /* Bordas arredondadas */
+    padding: 10px;
+    /* Espaçamento interno */
+    background-color: #ffffff1a;
+    /* Fundo branco com transparência */
+    color: rgb(165, 165, 165);
+    /* Cor do texto */
+}
+
+button {
+    border: none;
+    /* Remove a borda */
+    padding: 10px;
+    /* Espaçamento interno */
+    background-color: rgba(186, 186, 186, 0.176);
+    /* Fundo branco com transparência */
+    border-radius: 50%;
+    /* Bordas arredondadas */
+    cursor: pointer;
+    /* Muda o cursor para indicar que é clicável */
+
+}
+
+.Controle {
+    display: flex;
+    /* Mostrar / flexível */
+    align-items: center;
+    /* Alinha os itens verticalmente ao centro */
+    gap: 15px;
+    /* Espaçamento entre os botões */
+    margin-top: 10px;
+    /* Espaçamento superior */
+    margin-bottom: 10px; /* Espaçamento inferior */
+
+}
+
+.resultado {
+    padding: 16px;
+    /* Espaçamento interno */
+    background-color: rgba(186, 186, 186, 0.176);
+    /* Fundo branco com transparência */
+    border-radius: 15px;
+    /* Bordas arredondadas */
+}
+
+.titulo-traducao {
+    color: rgb(165, 165, 165);
+    /* Cor do texto */
+    font-size: 14px;
+    /* Tamanho da fonte */
+    margin-bottom: 10px;
+    /* Espaçamento inferior */
+}
+
+.traducao {
+    color: white;
+    /* Cor do texto */
+    font-size: 16px;
+    /* Tamanho da fonte */
+
+}
